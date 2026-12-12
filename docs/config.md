@@ -65,10 +65,19 @@
 | `lyric_anim_ms` | number | `260` | 行切换动画时长（内置样式） |
 | `lyric_appear` | bool | `true` | 整句弹入 |
 | `custom_anims` | array | `[]` | 自定义行动画，格式见 [JSON 格式](/json) |
-| `word_highlight` | string | `off` | `off` / `gradient` / `pulse` |
+| `word_highlight` | string | `off` | `off` / `gradient` / `pulse` / `custom` |
 | `highlight_color_1` | string | `#8A6CFF` | 已唱部分渐变起点 |
 | `highlight_color_2` | string | `#E9A8FF` | 已唱部分渐变终点 |
 | `highlight_pulse` | number | `22` | 弹动幅度 0–60 |
+| `ch_gradient` | bool | `true` | 自定义高亮是否用渐变 |
+| `ch_color_1` | string | `#8A6CFF` | 自定义高亮颜色 1 |
+| `ch_color_2` | string | `#E9A8FF` | 自定义高亮颜色 2 |
+| `ch_alpha` | number | `100` | 自定义高亮不透明度 0–100 |
+| `ch_pulse` | number | `22` | 自定义高亮弹动幅度 0–60 |
+| `ch_easing` | string | `bounce` | 自定义高亮弹动曲线（预设 / bezier / expr） |
+| `ch_bezier` | array | `[]` | 曲线为 bezier 时的控制点 |
+| `ch_exprs` | array | `[]` | 曲线为 expr 时的表达式 |
+| `ch_expr_mode` | string | `avg` | 表达式合成方式 avg / add / mul |
 | `lyric_bg` | string | `off` | 未高亮文字颜色：`off` / `solid` / `gradient` |
 | `lyric_bg_color_1` | string | `#000000` | 未高亮颜色 1 |
 | `lyric_bg_color_2` | string | `#000000` | 未高亮颜色 2（渐变时用） |
