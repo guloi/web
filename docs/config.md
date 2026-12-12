@@ -1,6 +1,8 @@
 # 配置项参考
 
-配置文件见 [JSON 格式](/json)。下面只列 `lyricpatch.json` 里的键；界面自己的外观选项（回弹幅度、按压弹动、底栏样式等）存在 `ui_prefs` SharedPreferences 里，不在这里。
+这一页只列 `lyricpatch.json` 里的键。文件位置和写法见 [JSON 格式](/json)。
+
+界面自己的外观选项（回弹幅度、按压弹动、底栏样式、动画速度等）存在 App 的 `ui_prefs` SharedPreferences 里，不在这个文件里。
 
 ## 总开关与保护
 
@@ -13,7 +15,7 @@
 
 | 键 | 类型 | 默认 | 说明 |
 | --- | --- | --- | --- |
-| `providers` | array | `["netease","lrclib"]` | 歌词源顺序 |
+| `providers` | array | `["netease","lrclib"]` | 歌词源顺序；支持 `netease`、`qq`、`kugou`、`lrclib`、`http:<base>` |
 | `hide_instrumental` | bool | `true` | 纯音乐不显示占位歌词 |
 | `translation` | bool | `true` | 显示翻译 |
 | `translation_providers` | array | `["netease"]` | 翻译源顺序 |
@@ -26,12 +28,12 @@
 
 | 键 | 类型 | 默认 | 说明 |
 | --- | --- | --- | --- |
-| `parse_word_formats` | bool | `true` | 解析 yrc / TTML 等逐字格式 |
-| `kugou_word_timing` | bool | `true` | 酷狗逐字 |
+| `parse_word_formats` | bool | `true` | 解析 yrc / TTML / 增强 LRC 等逐字格式 |
+| `kugou_word_timing` | bool | `true` | 用酷狗补逐字（行数要对得上才用） |
 | `estimate_word_timing` | bool | `true` | 没有逐字时按整行估算 |
 | `prefer_network_word_timing` | bool | `false` | 优先联网补逐字 |
 | `prefer_ttml` | bool | `true` | 补逐字时优先 TTML 源 |
-| `synth_word_timing` | bool | `false` | 合成本地逐字 |
+| `synth_word_timing` | bool | `false` | 按行时间轴合成逐字 |
 | `auto_word_timing` | bool | `true` | 自动补逐字 |
 | `word_timing_max_chars` | number | `0` | 只给不超过这个字数的行补逐字，0 = 不限 |
 | `word_timing_offset` | number | `0` | 逐字整体偏移（ms），高亮偏慢填负数 |
@@ -59,7 +61,7 @@
 
 | 键 | 类型 | 默认 | 说明 |
 | --- | --- | --- | --- |
-| `lyric_line_anim` | string | `fade` | `off` / `fade` / `up` / `down` / `left` / `right` / `zoom` / `bounce` / `custom:<id>` |
+| `lyric_line_anim` | string | `fade` | `off` / `fade` / `up` / `down` / `left` / `right` / `zoom` / `bounce` / `custom:<id>`（可逗号叠加） |
 | `lyric_anim_ms` | number | `260` | 行切换动画时长（内置样式） |
 | `lyric_appear` | bool | `true` | 整句弹入 |
 | `custom_anims` | array | `[]` | 自定义行动画，格式见 [JSON 格式](/json) |
@@ -71,6 +73,7 @@
 | `lyric_bg_color_1` | string | `#000000` | 未高亮颜色 1 |
 | `lyric_bg_color_2` | string | `#000000` | 未高亮颜色 2（渐变时用） |
 | `lyric_bg_alpha` | number | `30` | 未高亮颜色的不透明度 0–100 |
+| `lyric_bg_radius` | number | `12` | 歌词背景圆角 0–24 |
 
 ## 过滤与调试
 
