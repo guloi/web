@@ -1,9 +1,13 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
+  head: [
+    ['link', { rel: 'icon', href: '/logo.svg', type: 'image/svg+xml' }]
+  ],
   title: "LyricPatch",
   description: "SystemUI 状态栏歌词补源与逐字",
   themeConfig: {
+    logo: '/logo.svg',
     nav: [
       { text: '首页', link: '/' },
       { text: '使用说明', link: 'https://docs.kusilk.de5.net/lyricpatch.html' },

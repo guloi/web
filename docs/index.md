@@ -5,6 +5,9 @@ hero:
   name: "LyricPatch"
   text: "SystemUI 状态栏歌词补源与逐字"
   tagline: 在 DerpFest v17 上给状态栏歌词补逐字、翻译和外观。
+  image:
+    src: /logo.svg
+    alt: LyricPatch
   actions:
     - theme: brand
       text: 下载最新版
