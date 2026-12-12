@@ -37,7 +37,10 @@
 | `alpha` | number | 0 ~ 100 | 起始不透明度（%） |
 | `rotation` | number | -30 ~ 30 | 起始旋转角度 |
 | `ms` | number | 80 ~ 1200 | 时长（毫秒） |
-| `easing` | string | `bounce` / `overshoot` / `decel` / `linear` | 缓动 |
+| `easing` | string | `bounce` / `overshoot` / `decel` / `linear` / `ease-in` / `ease-in-out` / `sine` / `elastic` / `back` / `circular` | 缓动 |
+| `delay` | number | 0 ~ 600 | 换行后延迟多久开始（毫秒） |
+| `pivotX` | number | 0 ~ 100 | 缩放 / 旋转的水平轴心（%），50 是中心 |
+| `pivotY` | number | 0 ~ 100 | 缩放 / 旋转的垂直轴心（%） |
 
 示例：
 
