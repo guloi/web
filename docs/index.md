@@ -1,14 +1,29 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
-  name: "kusilk"
-  text: "个人网站"
-  tagline: '一些小玩意'
+  name: "LyricPatch"
+  text: "SystemUI 状态栏歌词补源与逐字"
+  tagline: 给类原生 SystemUI 的状态栏歌词补上逐字、翻译和外观，装完即用，不用改 ROM。
   actions:
     - theme: brand
-      text: 查看
-      link: /project-index 
+      text: 下载最新版
+      link: https://github.com/guloi/xposed-lyricPatch/releases
+    - theme: alt
+      text: 使用说明
+      link: /lyricpatch
 
-
+features:
+  - title: 多源取词
+    details: 网易云、QQ 音乐、酷狗、LRCLIB 依次兜底，逐字优先，还支持机翻和 TTML。
+  - title: 状态栏逐字
+    details: 卡拉 OK 式染色，渐变起止色和弹动幅度都能自己调。
+  - title: 外观可调
+    details: 自定义字体、字重、行切换动画，还能自己写多条自定义动画。
+  - title: 崩溃保护
+    details: SystemUI 崩溃自动记录并关掉总开关，下次打开 App 直接看日志。
+  - title: 长句滚动
+    details: 逐字模式长句不再被裁掉，跟着播放进度滚动。
+  - title: 总开关
+    details: 首页一键暂停全部功能，完全回到原生状态。
+---
