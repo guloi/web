@@ -15,6 +15,7 @@ hero:
     - theme: alt
       text: 使用说明
       link: https://docs.kusilk.de5.net/lyricpatch.html
+      target: _self
     - theme: alt
       text: CI 构建
       link: https://github.com/guloi/xposed-lyricPatch/releases/tag/ci
