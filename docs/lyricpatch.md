@@ -44,6 +44,7 @@ LyricPatch 是给 **DerpFest v17** 状态栏歌词用的 LSPosed 模块：System
 - 主源没有译文时，按 `translation_providers` 再找一份，并和原歌词按行对齐。
 - 中文歌默认不请求翻译（`skip_translation_for_chinese`），避免把同名歌的译文错贴过来。
 - 空翻译行、或者干脆永远不显示翻译，都有单独开关。
+- 配置的翻译源都没有结果时，会自动再试内置的 **网易云**、**QQ**；播放器 / ROM 自己给的歌词没有翻译时，也会按歌名补一份。
 
 ## 外观与动画
 
