@@ -6,14 +6,8 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
-      { text: '使用说明', link: '/lyricpatch' },
-      {
-        text: '文档',
-        items: [
-          { text: 'JSON 格式', link: '/json' },
-          { text: '配置项参考', link: '/config' }
-        ]
-      },
+      { text: '使用说明', link: 'https://docs.kusilk.de5.net/lyricpatch.html' },
+      { text: '文档', link: 'https://docs.kusilk.de5.net/' },
       { text: '下载', link: 'https://github.com/guloi/xposed-lyricPatch/releases' }
     ],
 
@@ -21,9 +15,9 @@ export default defineConfig({
       {
         text: '目录',
         items: [
-          { text: '使用说明', link: '/lyricpatch' },
-          { text: 'JSON 格式', link: '/json' },
-          { text: '配置项参考', link: '/config' }
+          { text: '使用说明', link: 'https://docs.kusilk.de5.net/lyricpatch.html' },
+          { text: 'JSON 格式', link: 'https://docs.kusilk.de5.net/json.html' },
+          { text: '配置项参考', link: 'https://docs.kusilk.de5.net/config.html' }
         ]
       }
     ],

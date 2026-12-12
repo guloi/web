@@ -11,7 +11,7 @@ hero:
       link: https://github.com/guloi/xposed-lyricPatch/releases
     - theme: alt
       text: 使用说明
-      link: /lyricpatch
+      link: https://docs.kusilk.de5.net/lyricpatch.html
 
 features:
   - title: 测试范围
