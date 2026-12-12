@@ -8,7 +8,8 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '使用说明', link: 'https://docs.kusilk.de5.net/lyricpatch.html' },
       { text: '文档', link: 'https://docs.kusilk.de5.net/' },
-      { text: '下载', link: 'https://github.com/guloi/xposed-lyricPatch/releases' }
+      { text: '下载', link: 'https://github.com/guloi/xposed-lyricPatch/releases/latest' },
+      { text: 'CI 构建', link: 'https://github.com/guloi/xposed-lyricPatch/releases/tag/ci' }
     ],
 
     sidebar: [

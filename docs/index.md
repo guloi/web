@@ -8,10 +8,13 @@ hero:
   actions:
     - theme: brand
       text: 下载最新版
-      link: https://github.com/guloi/xposed-lyricPatch/releases
+      link: https://github.com/guloi/xposed-lyricPatch/releases/latest
     - theme: alt
       text: 使用说明
       link: https://docs.kusilk.de5.net/lyricpatch.html
+    - theme: alt
+      text: CI 构建
+      link: https://github.com/guloi/xposed-lyricPatch/releases/tag/ci
 
 features:
   - title: 测试范围
