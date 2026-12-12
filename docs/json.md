@@ -1,5 +1,7 @@
 # JSON 格式
 
+> 动画字段、缓动曲线、叠加规则和逐字高亮脚本的完整说明见 [动画与高亮](/animations)。
+
 App 里所有设置最后都落在 `lyricpatch.json`。这一页讲文件的写法、`custom_anims` 的字段和导入导出规则。键名的完整列表见 [配置项参考](/config)。
 
 ## 配置文件 `lyricpatch.json`
