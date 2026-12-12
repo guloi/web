@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "LyricPatch"
   text: "SystemUI 状态栏歌词补源与逐字"
-  tagline: 给类原生 SystemUI 的状态栏歌词补上逐字、翻译和外观，装完即用，不用改 ROM。
+  tagline: 在 DerpFest v17 上给状态栏歌词补逐字、翻译和外观。测试使用，仅在 DerpFest v17 giuliac-Official-Stable(20261116) 上验证过。
   actions:
     - theme: brand
       text: 下载最新版
@@ -22,6 +22,8 @@ features:
     details: 自定义字体、字重、行切换动画，还能自己写多条自定义动画。
   - title: 崩溃保护
     details: SystemUI 崩溃自动记录并关掉总开关，下次打开 App 直接看日志。
+  - title: 测试范围
+    details: 只针对 DerpFest v17 giuliac-Official-Stable(20261116)。别的 ROM / 版本没测过，不保证可用。
   - title: 长句滚动
     details: 逐字模式长句不再被裁掉，跟着播放进度滚动。
   - title: 总开关
