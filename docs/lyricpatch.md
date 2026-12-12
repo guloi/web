@@ -3,7 +3,7 @@
 LyricPatch 是一个 LSPosed 模块，给 **DerpFest v17** 的状态栏歌词补上取词、逐字、翻译和外观。
 
 ::: warning 测试使用
-当前只针对 **DerpFest v17 giuliac-Official-Stable(20261116)** 验证过。其他 ROM、其他版本、后续 nightly 都没测，不保证能用；装之前先确认你的系统版本。
+当前只针对 **DerpFest v17 giuliac-Official-Stable(20261116)** 验证过。
 :::
 
 ## 安装
