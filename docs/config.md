@@ -80,7 +80,8 @@
 | `ch_expr_mode` | string | `avg` | 表达式合成方式 avg / add / mul |
 | `ch_script` | bool | `false` | 用脚本按词控制高亮 |
 | `ch_script_alpha` | string | `1` | 透明度脚本（0~1），可用 t / i / n |
-| `ch_script_mix` | string | `0` | 颜色混合脚本（0~1），可用 t / i / n |
+| `ch_script_mix` | string | `0` | 颜色混合脚本（旧版，兼容用） |
+| `ch_script_code` | string | 空 | 高亮脚本：多行赋值，控制 alpha / mix / hue / light，可用 t / i / n / p |
 | `lyric_bg` | string | `off` | 未高亮文字颜色：`off` / `solid` / `gradient` |
 | `lyric_bg_color_1` | string | `#000000` | 未高亮颜色 1 |
 | `lyric_bg_color_2` | string | `#000000` | 未高亮颜色 2（渐变时用） |
