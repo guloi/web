@@ -17,7 +17,7 @@ features:
   - title: 多源取词
     details: 网易云、QQ 音乐、酷狗、LRCLIB 依次兜底，逐字优先，还支持机翻和 TTML。
   - title: 状态栏逐字
-    details: 卡拉 OK 式染色，渐变起止色和弹动幅度都能自己调。
+    details: 卡拉 OK 式染色，渐变起止色、弹动幅度、没唱到的字色都能自己调。
   - title: 外观可调
     details: 自定义字体、字重、行切换动画，还能自己写多条自定义动画。
   - title: 崩溃保护
