@@ -70,6 +70,24 @@
 
 配好之后把 `lyric_line_anim` 设成 `custom:1` 就生效。
 
+### 叠加多条
+
+想同时播放多条动画，把 `lyric_line_anim` 写成 `custom:11,12,13`（逗号分隔，按顺序叠）：
+
+```json
+"custom_anims": [
+  { "id": 11, "name": "叠加1：位移与透明（底子）", "dx": 0, "dy": 35, "scale": 100, "alpha": 0, "rotation": 0, "ms": 350, "easing": "ease-out" },
+  { "id": 12, "name": "叠加2：缩放与旋转（灵魂）", "dx": 0, "dy": 0, "scale": 75, "alpha": 100, "rotation": -8, "ms": 500, "easing": "overshoot" },
+  { "id": 13, "name": "叠加3：横向微震（点缀）", "dx": -20, "dy": 0, "scale": 100, "alpha": 100, "rotation": 0, "ms": 450, "easing": "bounce" }
+]
+```
+
+```json
+"lyric_line_anim": "custom:11,12,13"
+```
+
+叠加规则：每层保留自己的 `ms` 和 `easing`，总时长取最长的一层；位移、旋转相加，缩放、透明度相乘。App 里也可以不写 JSON：外观 → 叠加自定义动画，勾选多条即可。
+
 ## 导入 / 导出
 
 - App 里：外观 → 行切换动画 → 自定义动画，可以新增、编辑、直接改 JSON、从文件导入、导出。
