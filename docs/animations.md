@@ -1,6 +1,6 @@
 # 自定义动画与逐字高亮
 
-> 适用 LyricPatch 5.93 及以上。设置入口：**设置 → 动画**；配置最终存在 `lyricpatch.json`，改完即生效。
+> 适用 LyricPatch 5.94 及以上。设置入口：**设置 → 动画**；配置最终存在 `lyricpatch.json`，改完即生效。
 
 ## 一、两条路：行动画 vs 逐字高亮
 
@@ -183,6 +183,34 @@ hue = 35 * sin(i * 0.8 + p * 6.283)
 "ch_script": true,
 "ch_script_code": "mix = 0.5 + 0.5 * sin(i * 0.9)\nhue = 24 * sin(i * 0.5)"
 ~~~
+
+### 3.6 一键导入 / 导出
+
+高亮编辑器底部有「导出 / 导入」两个按钮：
+
+- **导出**：保存成 `lyricpatch-highlight.json`，包含渐变开关、两个颜色、透明度、弹动幅度、弹动曲线（含贝塞尔 / 表达式）和脚本代码。
+- **导入**：选 JSON 文件就整套应用；选 `.txt` 脚本文本（内容不是 JSON）就直接当脚本导入，并自动打开脚本控制。
+- 导入失败会提示「导入失败」，当前配置不会被改动。
+
+导出的 JSON 长这样：
+
+~~~json
+{
+  "gradient": true,
+  "color1": "#8A6CFF",
+  "color2": "#E9A8FF",
+  "alpha": 100,
+  "pulse": 22,
+  "easing": "bounce",
+  "bezier": [],
+  "exprs": [],
+  "exprMode": "avg",
+  "script": true,
+  "scriptCode": "alpha = 0.75 + 0.25 * sin(t * pi)"
+}
+~~~
+
+自定义动画那边的导入 / 导出在列表页的「导入 / 导出」按钮，格式是动画数组（见 2.6）。
 
 ## 四、常见问题
 
