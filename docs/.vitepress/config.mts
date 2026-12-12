@@ -7,6 +7,13 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '使用说明', link: '/lyricpatch' },
+      {
+        text: '文档',
+        items: [
+          { text: 'JSON 格式', link: '/json' },
+          { text: '配置项参考', link: '/config' }
+        ]
+      },
       { text: '下载', link: 'https://github.com/guloi/xposed-lyricPatch/releases' }
     ],
 
@@ -14,7 +21,9 @@ export default defineConfig({
       {
         text: '目录',
         items: [
-          { text: '使用说明', link: '/lyricpatch' }
+          { text: '使用说明', link: '/lyricpatch' },
+          { text: 'JSON 格式', link: '/json' },
+          { text: '配置项参考', link: '/config' }
         ]
       }
     ],

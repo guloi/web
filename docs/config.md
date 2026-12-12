@@ -1,0 +1,82 @@
+# 配置项参考
+
+配置文件见 [JSON 格式](/json)。下面只列 `lyricpatch.json` 里的键；界面自己的外观选项（回弹幅度、按压弹动、底栏样式等）存在 `ui_prefs` SharedPreferences 里，不在这里。
+
+## 总开关与保护
+
+| 键 | 类型 | 默认 | 说明 |
+| --- | --- | --- | --- |
+| `enabled` | bool | `true` | 模块总开关；关掉后所有钩子直接放行 |
+| `crash_guard` | bool | `true` | SystemUI 崩溃时记录日志、自动关总开关、发通知 |
+
+## 取词与翻译
+
+| 键 | 类型 | 默认 | 说明 |
+| --- | --- | --- | --- |
+| `providers` | array | `["netease","lrclib"]` | 歌词源顺序 |
+| `hide_instrumental` | bool | `true` | 纯音乐不显示占位歌词 |
+| `translation` | bool | `true` | 显示翻译 |
+| `translation_providers` | array | `["netease"]` | 翻译源顺序 |
+| `machine_translation` | string | `source` | `auto` / `source` / `off` |
+| `hide_empty_translation` | bool | `true` | 空翻译行不显示 |
+| `hide_translation_always` | bool | `false` | 永远不显示翻译 |
+| `skip_translation_for_chinese` | bool | `true` | 中文歌不请求翻译 |
+
+## 逐字
+
+| 键 | 类型 | 默认 | 说明 |
+| --- | --- | --- | --- |
+| `parse_word_formats` | bool | `true` | 解析 yrc / TTML 等逐字格式 |
+| `kugou_word_timing` | bool | `true` | 酷狗逐字 |
+| `estimate_word_timing` | bool | `true` | 没有逐字时按整行估算 |
+| `prefer_network_word_timing` | bool | `false` | 优先联网补逐字 |
+| `prefer_ttml` | bool | `true` | 补逐字时优先 TTML 源 |
+| `synth_word_timing` | bool | `false` | 合成本地逐字 |
+| `auto_word_timing` | bool | `true` | 自动补逐字 |
+| `word_timing_max_chars` | number | `0` | 只给不超过这个字数的行补逐字，0 = 不限 |
+| `word_timing_offset` | number | `0` | 逐字整体偏移（ms），高亮偏慢填负数 |
+
+## 长句滚动
+
+| 键 | 类型 | 默认 | 说明 |
+| --- | --- | --- | --- |
+| `word_scroll` | bool | `true` | 逐字模式长句滚动 |
+| `word_scroll_follow` | bool | `true` | 跟着播放进度滚 |
+| `word_scroll_start_pct` | number | `0` | 从行宽的百分之几开始滚 |
+| `word_scroll_speed` | number | `0` | 滚动速度，0 = 自动 |
+| `word_scroll_delay` | number | `500` | 开始滚动前的等待（ms） |
+
+## 字体
+
+| 键 | 类型 | 默认 | 说明 |
+| --- | --- | --- | --- |
+| `custom_font` | bool | `false` | 启用自定义字体（由 App 用 SAF 选文件） |
+| `font_name` | string | 空 | 显示用的文件名 |
+| `font_stamp` | string | 空 | 文件指纹（长度#修改时间），换文件时自动重载 |
+| `font_weight` | number | `400` | 字重 100–900 |
+
+## 动画与外观
+
+| 键 | 类型 | 默认 | 说明 |
+| --- | --- | --- | --- |
+| `lyric_line_anim` | string | `fade` | `off` / `fade` / `up` / `down` / `left` / `right` / `zoom` / `bounce` / `custom:<id>` |
+| `lyric_anim_ms` | number | `260` | 行切换动画时长（内置样式） |
+| `lyric_appear` | bool | `true` | 整句弹入 |
+| `custom_anims` | array | `[]` | 自定义行动画，格式见 [JSON 格式](/json) |
+| `word_highlight` | string | `off` | `off` / `gradient` / `pulse` |
+| `highlight_color_1` | string | `#8A6CFF` | 已唱部分渐变起点 |
+| `highlight_color_2` | string | `#E9A8FF` | 已唱部分渐变终点 |
+| `highlight_pulse` | number | `22` | 弹动幅度 0–60 |
+| `lyric_bg` | string | `off` | 未高亮文字颜色：`off` / `solid` / `gradient` |
+| `lyric_bg_color_1` | string | `#000000` | 未高亮颜色 1 |
+| `lyric_bg_color_2` | string | `#000000` | 未高亮颜色 2（渐变时用） |
+| `lyric_bg_alpha` | number | `30` | 未高亮颜色的不透明度 0–100 |
+
+## 过滤与调试
+
+| 键 | 类型 | 默认 | 说明 |
+| --- | --- | --- | --- |
+| `app_whitelist` | array | `[]` | 只在列出的应用里生效 |
+| `app_blacklist` | array | `[]` | 跳过列出的应用 |
+| `log_level` | string | `info` | `silent` / `info` / `debug` / `verbose` |
+| `debug_log` | bool | `false` | 旧开关，仍兼容 |

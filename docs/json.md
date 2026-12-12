@@ -1,0 +1,81 @@
+# JSON 格式
+
+## 配置文件 `lyricpatch.json`
+
+- 位置：App 私有目录 `/data/user/0/com.lyricpatch/files/lyricpatch.json`，SystemUI 侧的模块通过 ContentProvider 读取，不直接碰文件。
+- 扁平 JSON，值用原生类型：开关是 `true` / `false`，数字是 number，列表是数组，其余是字符串。
+- 保存是「先写 `.tmp` 再 rename」，SystemUI 不会读到半截文件；改完即生效，不用重启。
+- 兼容旧格式：嵌套 `{"values":{...}}`、顶层字符串键值、旧版 `lyricpatch.conf` 都能读，下次保存统一重写成扁平 JSON。
+
+```json
+{
+  "enabled": true,
+  "crash_guard": true,
+  "providers": ["netease", "lrclib"],
+  "translation": true,
+  "word_highlight": "pulse",
+  "highlight_color_1": "#8A6CFF",
+  "highlight_color_2": "#E9A8FF",
+  "highlight_pulse": 22,
+  "lyric_line_anim": "custom:1",
+  "custom_anims": [],
+  "log_level": "info"
+}
+```
+
+## `custom_anims`：自定义行动画
+
+数组，每个元素是一条动画：
+
+| 字段 | 类型 | 范围 | 说明 |
+| --- | --- | --- | --- |
+| `id` | number | ≥ 1 | 唯一；`lyric_line_anim` 写 `custom:<id>` 引用它 |
+| `name` | string | — | 显示名，行切换动画里按名字选 |
+| `dx` | number | -100 ~ 100 | 起始左右位移，相对自身宽度（%） |
+| `dy` | number | -100 ~ 100 | 起始上下位移，相对自身高度（%） |
+| `scale` | number | 40 ~ 160 | 起始缩放（%），100 为原尺寸 |
+| `alpha` | number | 0 ~ 100 | 起始不透明度（%） |
+| `rotation` | number | -30 ~ 30 | 起始旋转角度 |
+| `ms` | number | 80 ~ 1200 | 时长（毫秒） |
+| `easing` | string | `bounce` / `overshoot` / `decel` / `linear` | 缓动 |
+
+示例：
+
+```json
+"custom_anims": [
+  {
+    "id": 1,
+    "name": "从左滑入",
+    "dx": -60,
+    "dy": 0,
+    "scale": 90,
+    "alpha": 0,
+    "rotation": 0,
+    "ms": 300,
+    "easing": "bounce"
+  },
+  {
+    "id": 2,
+    "name": "透明旋转进场",
+    "dx": 0,
+    "dy": 20,
+    "scale": 100,
+    "alpha": 0,
+    "rotation": 8,
+    "ms": 260,
+    "easing": "overshoot"
+  }
+]
+```
+
+配好之后把 `lyric_line_anim` 设成 `custom:1` 就生效。
+
+## 导入 / 导出
+
+- App 里：外观 → 行切换动画 → 自定义动画，可以新增、编辑、直接改 JSON、从文件导入、导出。
+- 导入接受三种写法：数组、单个对象、`{"anims":[...]}`；导出固定是数组。
+- 整套配置的备份在 设置 → 其他设置 → 导入配置 / 导出配置（zip / JSON）。
+
+## 颜色
+
+所有颜色字段都用 `#RRGGBB`（例如 `#8A6CFF`）。
