@@ -1,11 +1,12 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
+  lang: 'zh-CN',
   head: [
     ['link', { rel: 'icon', href: '/logo.svg', type: 'image/svg+xml' }]
   ],
   title: "LyricPatch",
-  description: "SystemUI 状态栏歌词补源与逐字",
+  description: "SystemUI 状态栏歌词补源、逐字与可视化动画",
   themeConfig: {
     logo: '/logo.svg',
     nav: [
@@ -32,6 +33,11 @@ export default defineConfig({
 
     socialLinks: [
       { icon: 'github', link: 'https://github.com/guloi/xposed-lyricPatch' }
-    ]
+    ],
+
+    footer: {
+      message: 'LyricPatch · 给 SystemUI 状态栏歌词补源、补逐字、加动画',
+      copyright: 'LSPosed 模块 · 基于 libxposed API 102'
+    }
   }
 })
