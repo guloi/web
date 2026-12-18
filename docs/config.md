@@ -72,6 +72,7 @@
 | `ch_gradient` | bool | `true` | 自定义高亮是否用渐变 |
 | `ch_color_1` | string | `#8A6CFF` | 自定义高亮颜色 1 |
 | `ch_color_2` | string | `#E9A8FF` | 自定义高亮颜色 2 |
+| `ch_monet` | bool | `false` | 莫奈取色：用壁纸的 Material You 主色 / 三色填充颜色 1、颜色 2 |
 | `ch_alpha` | number | `100` | 自定义高亮不透明度 0–100 |
 | `ch_pulse` | number | `22` | 自定义高亮弹动幅度 0–60 |
 | `ch_easing` | string | `bounce` | 自定义高亮弹动曲线（预设 / bezier / expr） |
