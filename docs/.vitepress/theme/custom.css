@@ -105,6 +105,15 @@ html {
   background: rgba(138, 108, 255, 0.26);
 }
 
+body {
+  background-color: var(--vp-c-bg);
+  background-image:
+    radial-gradient(ellipse 70% 45% at 100% 0%, var(--lp-glow-1), transparent 70%),
+    radial-gradient(ellipse 50% 35% at 0% 24%, var(--lp-glow-2), transparent 70%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
 /* Home hero */
 
 .VPHero {
@@ -238,6 +247,16 @@ html {
   letter-spacing: -0.03em;
 }
 
+.vp-doc h1::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin-top: 14px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6d5dfc, #74e7dd);
+}
+
 .vp-doc h2 {
   position: relative;
   margin-top: 44px;
@@ -349,6 +368,28 @@ html {
 .VPSidebarItem.is-active > .item .link > .text {
   color: var(--vp-c-brand-1);
   font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  .VPNavBar,
+  .VPNavBar:not(.home),
+  .VPNavBar.screen-open {
+    background-color: var(--vp-c-bg) !important;
+    backdrop-filter: none;
+  }
+
+  .VPNavBar.screen-open {
+    border-bottom-color: transparent !important;
+  }
+
+  .VPNavScreen {
+    padding: 0 24px;
+  }
+
+  .VPNavScreen .container {
+    max-width: none;
+    padding-top: 8px;
+  }
 }
 
 /* Backward-compatible helper */

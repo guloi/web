@@ -3,8 +3,8 @@ layout: home
 
 hero:
   name: "LyricPatch"
-  text: "状态栏歌词，补全每一个字"
-  tagline: 给 DerpFest v17 的 SystemUI 状态栏歌词补上多源取词、真逐字、翻译和可视化动画编辑器；不改播放器，不碰音频，改完即生效。
+  text: "状态栏歌词补源与逐字"
+  tagline: 给 DerpFest v17 的 SystemUI 状态栏歌词补上逐字染色、翻译和外观定制。
   image:
     src: /logo.svg
     alt: LyricPatch
@@ -17,36 +17,23 @@ hero:
       link: https://docs.kusilk.de5.net/lyricpatch.html
       target: _self
     - theme: alt
-      text: 动画与高亮
-      link: https://docs.kusilk.de5.net/animations.html
-      target: _self
+      text: CI 构建
+      link: https://github.com/guloi/xposed-lyricPatch/releases/tag/ci
 
 features:
-  - title: 可视化动画编辑器
-    details: 独立编辑页面，顶部固定预览；拖预览文字改位移、拖圆点改轴心、拖曲线改缓动，支持贝塞尔、表达式和多条叠加，添加动画不再进弹窗。
-  - title: 自定义逐字高亮
-    details: 渐变或单色、两个颜色、不透明度、弹动幅度和弹动曲线都能调；还能用逐词脚本控制每个字的透明度、混色和色相，独立页面里实时预览。
-  - title: 逐字染色与长句滚动
-    details: 有 yrc / TTML 真逐字时按字高亮，没有就按行估算；长句不再被状态栏裁掉，能跟播放进度滚，逐字偏移和字数上限也能单独调。
+  - title: 逐字染色
+    details: 有 yrc / TTML 逐字歌词时按字高亮，渐变起止色、弹动幅度、没唱到的字色都能单独调；没有真逐字也能按行估算，不会只剩一整句死歌词。
+  - title: 行切换动画
+    details: 淡入、上滑、下滑、左右滑、缩放、弹入之外，还能自己写动画：位移、缩放、旋转、透明度、时长、缓动、延迟、轴心，多条可以叠在一起播。
   - title: 多源取词
-    details: 网易云、QQ 音乐、酷狗、LRCLIB 并行查询、按顺序兜底；也能接音理 / lyricon 之类的本地 HTTP 源，取词失败自动重试三次。
+    details: 网易云、QQ 音乐、酷狗、LRCLIB 并行查询、按顺序兜底，优先拿真逐字，拿不到再退回普通 LRC；也能接音理 / lyricon 之类的本地 HTTP 源。
   - title: 翻译
-    details: 优先用歌词源自带的译文，缺了再按翻译源对齐补一份；中文歌默认跳过，机器翻译可跟随 ROM、源优先或关闭。
+    details: 用歌词源自带的译文，或者设备端模型 / 联网机翻；中文歌默认不请求翻译，免得多出一行对不上的残影。
+  - title: 长句滚动
+    details: 逐字模式下的长句不再被状态栏裁掉，按播放进度慢慢滚。
   - title: 崩溃保护
-    details: SystemUI 崩溃会记日志、自动关掉总开关、发通知；下次打开 App 就能看到崩溃记录，不会陷入重启—崩溃循环。
+    details: SystemUI 崩了会记日志、自动关总开关、发通知；下次打开 App 直接看崩溃记录，不会一直重启一直崩。
 ---
-
-## 动画编辑器
-
-设置 → 动画 → 自定义动画，打开独立编辑器：
-
-- 顶部固定预览和播放控制，参数分为「位移 / 外观 / 时间 / 缓动」四页；
-- 预览框里直接拖文字改位移、拖圆点改轴心，缓动曲线拖控制点会自动写入贝塞尔；
-- 表达式可以写多条，按平均 / 相加 / 相乘合成；
-- 列表里点「添加动画」新建，保存时才会写入；「叠加」页可勾选多条一起播放并整体预览；
-- 自定义逐字高亮同样是独立页面，预览固定、配置区上下滚动，可导出 / 导入 JSON 或脚本。
-
-详细字段、缓动和脚本语法见 [动画与高亮](https://docs.kusilk.de5.net/animations.html)。
 
 ## 三步开始
 
@@ -64,8 +51,7 @@ LyricPatch 是 LSPosed 模块，不碰音频、不改播放器，只在 SystemUI
 
 - 原来的歌词源取不到词、只给整行 LRC 时，由模块补上取词、逐字和翻译；
 - 取到的歌词仍然交给 ROM 自己的 `LyricResponseParser` 渲染，所以状态栏的排版、点击、通知栏联动都还是系统原来那套；
-- 所有配置存在 App 里，SystemUI 通过 ContentProvider 只读拿配置，改完即生效；
-- 动画、逐字高亮和配置 JSON 都在 App 里单独编辑，不需要重启。
+- 所有配置存在 App 里，SystemUI 通过 ContentProvider 只读拿配置，改完即生效。
 
 详细说明看 [使用说明](https://docs.kusilk.de5.net/lyricpatch.html)，键名和默认值看 [配置项参考](https://docs.kusilk.de5.net/config.html)。
 
