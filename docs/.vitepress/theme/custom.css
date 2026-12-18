@@ -31,15 +31,6 @@
   --vp-nav-bg-color: rgba(251, 250, 255, 0.88);
   --vp-sidebar-bg-color: #fbfaff;
 
-  --vp-home-hero-name-color: transparent;
-  --vp-home-hero-name-background: linear-gradient(
-    120deg, #5b4bc6 10%, #8a6cff 45%, #e9a8ff 72%, #61d6c3 100%
-  );
-  --vp-home-hero-image-background-image: radial-gradient(
-    circle at 30% 30%, rgba(109, 93, 252, 0.55), rgba(116, 231, 221, 0.22) 60%, transparent 75%
-  );
-  --vp-home-hero-image-filter: blur(56px);
-
   --vp-button-brand-border: transparent;
   --vp-button-brand-text: #fff;
   --vp-button-brand-bg: #5b4bc6;
@@ -50,11 +41,7 @@
   --vp-button-brand-active-text: #fff;
   --vp-button-brand-active-bg: #3f3299;
 
-  --lp-card-a: rgba(255, 255, 255, 0.96);
-  --lp-card-b: rgba(243, 239, 255, 0.88);
   --lp-card-shadow: rgba(58, 42, 130, 0.13);
-  --lp-glow-1: rgba(109, 93, 252, 0.16);
-  --lp-glow-2: rgba(116, 231, 221, 0.12);
 }
 
 .dark {
@@ -83,18 +70,7 @@
   --vp-nav-bg-color: rgba(15, 12, 25, 0.88);
   --vp-sidebar-bg-color: #0f0c19;
 
-  --vp-home-hero-name-background: linear-gradient(
-    120deg, #d8ceff 10%, #b9a8ff 45%, #ffb3e6 72%, #8ff4e8 100%
-  );
-  --vp-home-hero-image-background-image: radial-gradient(
-    circle at 30% 30%, rgba(143, 124, 255, 0.5), rgba(97, 214, 195, 0.18) 60%, transparent 75%
-  );
-
-  --lp-card-a: rgba(31, 25, 50, 0.92);
-  --lp-card-b: rgba(21, 16, 33, 0.92);
   --lp-card-shadow: rgba(0, 0, 0, 0.32);
-  --lp-glow-1: rgba(143, 124, 255, 0.18);
-  --lp-glow-2: rgba(97, 214, 195, 0.10);
 }
 
 html {
@@ -107,35 +83,9 @@ html {
 
 body {
   background-color: var(--vp-c-bg);
-  background-image:
-    radial-gradient(ellipse 70% 45% at 100% 0%, var(--lp-glow-1), transparent 70%),
-    radial-gradient(ellipse 50% 35% at 0% 24%, var(--lp-glow-2), transparent 70%);
-  background-attachment: fixed;
-  background-repeat: no-repeat;
 }
 
 /* Home hero */
-
-.VPHero {
-  position: relative;
-  overflow: hidden;
-}
-
-.VPHero::before {
-  content: "";
-  position: absolute;
-  inset: -20% -10% auto;
-  height: 120%;
-  background:
-    radial-gradient(circle at 15% 25%, var(--lp-glow-1), transparent 52%),
-    radial-gradient(circle at 85% 10%, var(--lp-glow-2), transparent 48%);
-  pointer-events: none;
-}
-
-.VPHero .container {
-  position: relative;
-  z-index: 1;
-}
 
 .VPHero .name,
 .VPHero .text {
@@ -178,16 +128,6 @@ body {
   font-weight: 600;
 }
 
-.VPButton.brand {
-  background-image: linear-gradient(120deg, #5b4bc6, #7d63f2);
-  box-shadow: 0 12px 30px rgba(91, 75, 198, 0.28);
-}
-
-.VPButton.brand:hover {
-  background-image: linear-gradient(120deg, #4b3cb3, #6d52e8);
-  box-shadow: 0 16px 36px rgba(91, 75, 198, 0.36);
-}
-
 .VPButton.alt {
   border-color: var(--vp-c-border);
   background: var(--vp-c-bg-elv);
@@ -205,9 +145,9 @@ body {
   position: relative;
   height: 100%;
   overflow: hidden;
-  border: 1px solid var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
   border-radius: 18px;
-  background: linear-gradient(155deg, var(--lp-card-a), var(--lp-card-b));
+  background: var(--vp-c-bg-elv);
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -216,7 +156,7 @@ body {
   position: absolute;
   inset: 0 0 auto 0;
   height: 3px;
-  background: linear-gradient(90deg, #6d5dfc, #e9a8ff, #74e7dd);
+  background: var(--vp-c-brand-2);
   opacity: 0;
   transition: opacity 0.25s ease;
 }
@@ -254,7 +194,7 @@ body {
   height: 4px;
   margin-top: 14px;
   border-radius: 999px;
-  background: linear-gradient(90deg, #6d5dfc, #74e7dd);
+  background: var(--vp-c-brand-2);
 }
 
 .vp-doc h2 {
@@ -271,7 +211,7 @@ body {
   height: 0.9em;
   margin-right: 10px;
   border-radius: 999px;
-  background: linear-gradient(180deg, #6d5dfc, #74e7dd);
+  background: var(--vp-c-brand-2);
   vertical-align: -0.08em;
 }
 
