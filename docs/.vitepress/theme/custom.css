@@ -42,6 +42,8 @@
   --vp-button-brand-active-bg: #3f3299;
 
   --lp-card-shadow: rgba(58, 42, 130, 0.13);
+  --lp-scroll-thumb: rgba(91, 75, 198, 0.32);
+  --lp-scroll-thumb-hover: rgba(91, 75, 198, 0.56);
 }
 
 .dark {
@@ -71,6 +73,8 @@
   --vp-sidebar-bg-color: #0f0c19;
 
   --lp-card-shadow: rgba(0, 0, 0, 0.32);
+  --lp-scroll-thumb: rgba(193, 179, 255, 0.26);
+  --lp-scroll-thumb-hover: rgba(193, 179, 255, 0.48);
 }
 
 html {
@@ -79,6 +83,36 @@ html {
 
 ::selection {
   background: rgba(138, 108, 255, 0.26);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--lp-scroll-thumb) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: var(--lp-scroll-thumb);
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--lp-scroll-thumb-hover);
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-corner {
+  background: transparent;
 }
 
 body {

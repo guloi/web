@@ -36,7 +36,7 @@
 | `synth_word_timing` | bool | `false` | 按行时间轴合成逐字 |
 | `auto_word_timing` | bool | `true` | 自动补逐字 |
 | `word_timing_max_chars` | number | `0` | 只给不超过这个字数的行补逐字，0 = 不限 |
-| `word_timing_offset` | number | `0` | 逐字整体偏移（ms），高亮偏慢填负数 |
+| `word_timing_offset` | number | `0` | 逐字整体偏移（ms），对 TTML / 网易云 / QQ / 酷狗和合成逐字都生效；高亮偏慢填负数 |
 
 ## 长句滚动
 
