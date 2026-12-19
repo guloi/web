@@ -12,7 +12,7 @@
 | number | 数字，不要加引号 | `"ch_alpha": 100` |
 | string | 双引号括起来 | `"word_highlight": "custom"` |
 | array | 方括号，元素用逗号分隔 | `"providers": ["netease", "lrclib"]` |
-| 颜色 | 字符串 `#RRGGBB` | `"highlight_color_1": "#5CB67B"` |
+| 颜色 | 字符串 `#RRGGBB` | `"highlight_color_1": "#88B028"` |
 | 枚举 | 直接写字面值；可选值见各表说明 | `"ch_easing": "bounce"` |
 
 改完后保存即生效；界面里能改的项会自动写回同一份文件。脚本函数的参数和写法见 [动画与高亮](/animations#33-脚本)。
@@ -79,12 +79,12 @@
 | `lyric_appear` | bool | `true` | 整句弹入 |
 | `custom_anims` | array | `[]` | 自定义行动画，格式见 [JSON 格式](/json) |
 | `word_highlight` | string | `off` | `off` / `gradient` / `pulse` / `custom` |
-| `highlight_color_1` | string | `#5CB67B` | 已唱部分渐变起点 |
-| `highlight_color_2` | string | `#A8E063` | 已唱部分渐变终点 |
+| `highlight_color_1` | string | `#88B028` | 已唱部分渐变起点 |
+| `highlight_color_2` | string | `#C6D85A` | 已唱部分渐变终点 |
 | `highlight_pulse` | number | `22` | 弹动幅度 0–60 |
 | `ch_gradient` | bool | `true` | 自定义高亮是否用渐变 |
-| `ch_color_1` | string | `#5CB67B` | 自定义高亮颜色 1 |
-| `ch_color_2` | string | `#A8E063` | 自定义高亮颜色 2 |
+| `ch_color_1` | string | `#88B028` | 自定义高亮颜色 1 |
+| `ch_color_2` | string | `#C6D85A` | 自定义高亮颜色 2 |
 | `ch_monet` | bool | `false` | 莫奈取色：用壁纸的 Material You 主色 / 三色填充颜色 1、颜色 2 |
 | `ch_alpha` | number | `100` | 自定义高亮不透明度 0–100 |
 | `ch_pulse` | number | `22` | 自定义高亮弹动幅度 0–60 |
