@@ -22,9 +22,10 @@ LyricPatch 是给 **DerpFest v17** 状态栏歌词用的 LSPosed 模块：System
 
 设置 → 模块 → 调试 → 运行日志。
 
-- 每条默认折叠，点开后显示完整内容；支持单条复制和复制全部。
+- 每条默认折叠，点开后显示完整内容；支持单条复制、复制全部和清空（需要确认）。
 - 包含 App 事件、SystemUI hook 随报活回传的日志，以及 SystemUI / App 崩溃记录。
 - hook 的详细调试日志仍在 Android logcat。
+- hook 状态只在打开页面或 App 回前台时检查一次，不再定时轮询。
 
 ## 取词
 
