@@ -1,6 +1,6 @@
 # 自定义动画与逐字高亮
 
-> 适用 LyricPatch 6.34 及以上。设置入口：**设置 → 动画**。动画编辑器、叠加编辑和自定义逐字高亮都是独立页面；配置最终存在 `lyricpatch.json`，改完即生效。
+> 适用 LyricPatch 6.35 及以上。设置入口：**设置 → 动画**。动画编辑器、叠加编辑和自定义逐字高亮都是独立页面；配置最终存在 `lyricpatch.json`，改完即生效。
 
 ## 一、两条路：行动画 vs 逐字高亮
 
@@ -161,8 +161,12 @@ t*t*(3-2*t)       smoothstep
 | `lyric_bg_color_1` / `lyric_bg_color_2` | 颜色值 | 配置值 | 整行未高亮颜色 1 / 2；用 `rgb(r,g,b)` 构造，建议写成 `lyric_bg_color_1 = rgb(pr,pg,pb)` |
 | `lyric_bg_alpha` | 0 ~ 100 | 配置值 | 整行未高亮颜色透明度 |
 | `lyric_bg_radius` | 0 ~ 24 | 配置值 | 整行歌词背景圆角 |
+| `translation_r` / `translation_g` / `translation_b` | 0 ~ 1 | 不写 | 翻译副标题独立颜色；写任意一个就覆盖翻译颜色，未写通道按 0 |
+| `translation_color` | `0xRRGGBB` | 不写 | 翻译副标题颜色，通常写 `rgb(r,g,b)`；和 `translation_r/g/b` 同时存在时后者优先 |
+| `translation_alpha` | 0 ~ 1 | 保持原透明度 | 翻译副标题透明度 |
+| `translation_hue` / `translation_light` | -180 ~ 180 / 0 ~ 2 | 0 / 1 | 翻译副标题色相旋转 / 明度倍数 |
 
-背景这组输出是**整行设置**，脚本只在 `i=0` 时取一次；颜色用 `rgb(r,g,b)`（各通道 0~1）构造成 `0xRRGGBB`。写了任意一个 `lyric_bg*` 就会覆盖对应配置，其它词求值不影响背景。
+背景和翻译颜色这组输出是**整行设置**，脚本只在 `i=0` 时取一次；颜色用 `rgb(r,g,b)`（各通道 0~1）构造成 `0xRRGGBB`。写了任意一个对应输出就会覆盖配置，其它词求值不影响背景/翻译。翻译颜色只影响状态栏的翻译副标题，不影响主歌词。
 
 **运算符**：`+ - * / % ^`、括号、比较（`> < >= <= == !=`，成立返回 1）。
 
@@ -219,6 +223,12 @@ hue = 35 * sin(i * 0.8 + p * 6.283)
 lyric_bg = 1
 lyric_bg_color_1 = rgb(pr, pg, pb)
 lyric_bg_alpha = 60
+
+# 翻译副标题独立用封面辅色
+translation_r = sr
+translation_g = sg
+translation_b = sb
+translation_alpha = 0.85
 ~~~
 
 **限制**：最多 32 行、每行 160 字符、总长 4000 字符；解析失败时 App 会标红所有错误行、用莫奈强调色标出具体字符位置、列出各行行号和原因，并退回普通高亮；某行求值出错只影响那一行，不会影响歌词显示。
