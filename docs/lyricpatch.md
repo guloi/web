@@ -29,7 +29,7 @@ LyricPatch 是给 **DerpFest v17** 状态栏歌词用的 LSPosed 模块：System
 
 ## 预测性返回
 
-独立设置页支持系统预测性返回手势；松手提交后按「页面过渡」设置播放切页动画。动画编辑器的编辑 / 叠加 / JSON 子页滑返时也会跟随手势预览。
+独立设置页使用 AndroidX `OnBackPressedCallback` 的 started / progressed / cancelled / pressed 回调自行驱动返回动画，窗口透明露出上一页；松手提交前一直跟随手势。动画编辑器的编辑 / 叠加 / JSON 子页也支持滑动预览。
 
 ## 取词
 
