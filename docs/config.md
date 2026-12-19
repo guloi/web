@@ -101,6 +101,9 @@
 | `lyric_bg_color_2` | string | `#000000` | 未高亮颜色 2（渐变时用） |
 | `lyric_bg_alpha` | number | `30` | 未高亮颜色的不透明度 0–100 |
 | `lyric_bg_radius` | number | `12` | 歌词背景圆角 0–24 |
+| `translation_color_custom` | bool | `false` | 状态栏翻译副标题使用自定义颜色 |
+| `translation_color` | string | `#FFFFFF` | 翻译副标题颜色 |
+| `translation_alpha` | number | `100` | 翻译副标题不透明度 0–100 |
 
 ## 过滤与调试
 
