@@ -14,7 +14,7 @@ LyricPatch 是给 **DerpFest v17** 状态栏歌词用的 LSPosed 模块：System
 
 > 模块只对带状态栏歌词入口的 SystemUI（`LyricSourceFactory` / `LyricTextView`）下手。结构对不上时日志里会直接写找不到类，不会乱挂钩子。
 
-> 桌面图标带 monochrome 单色层；启动器开启「主题图标」后，图标会跟随系统主题色着色（App 内的自定义取色不会直接改变桌面图标颜色）。
+> 桌面图标带 monochrome 单色层；需要在启动器设置里开启「主题图标」，图标才会跟随系统主题色着色（App 内的自定义取色不会直接改变桌面图标颜色；部分启动器不支持该功能）。
 
 ## 取词
 
