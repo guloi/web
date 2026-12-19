@@ -9,7 +9,7 @@ App 里所有设置最后都落在 `lyricpatch.json`。这一页讲文件的写�
 - **位置**：App 私有目录 `/data/user/0/com.lyricpatch/files/lyricpatch.json`。SystemUI 侧的模块通过 ContentProvider 只读，不直接碰文件。
 - **结构**：扁平 JSON，值用原生类型——开关是 `true` / `false`，数字是 number，列表是数组，其余是字符串。
 - **保存**：先写 `.tmp` 再 rename，SystemUI 不会读到半截文件；改完即生效，不用重启。
-- **兼容旧格式**：嵌套的 `{"values":{...}}`、顶层字符串键值、旧版 `lyricpatch.conf` 都能读，下次保存统一重写成扁平 JSON。
+- **只读扁平 JSON**：不再兼容嵌套 `values`、`key=value` 或旧版 `lyricpatch.conf`。
 
 一个最小的例子：
 
@@ -124,4 +124,4 @@ App 的「叠加」页可以勾选多条直接看叠加后的整体效果，每�
 
 - 编辑框里真正换的行，在 JSON 中会写成 `\n` 转义；读取后还原成真正的换行。
 - 脚本里如果写的是字面量反斜杠 + `n`（两个字符），App 保存时会写成 `\\n`，读回来仍然是这两个字符，**不会被当成换行符**。
-- 手改 JSON 时要按 JSON 规则：`\n` 是换行，想要字面量 `\n` 必须写 `\\n`。旧版 key=value 配置不按 Properties 反转义，反斜杠保持原样。
+- 手改 JSON 时要按 JSON 规则：`\n` 是换行，想要字面量 `\n` 必须写 `\\n`。
