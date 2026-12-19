@@ -20,8 +20,8 @@ App 里所有设置最后都落在 `lyricpatch.json`。这一页讲文件的写�
   "providers": ["netease", "lrclib"],
   "translation": true,
   "word_highlight": "pulse",
-  "highlight_color_1": "#8A6CFF",
-  "highlight_color_2": "#E9A8FF",
+  "highlight_color_1": "#5CB67B",
+  "highlight_color_2": "#A8E063",
   "highlight_pulse": 22,
   "lyric_line_anim": "custom:1",
   "custom_anims": [],
@@ -118,4 +118,4 @@ App 的「叠加」页可以勾选多条直接看叠加后的整体效果，每�
 
 ## 颜色
 
-所有颜色字段都用 `#RRGGBB`（例如 `#8A6CFF`）。
+所有颜色字段都用 `#RRGGBB`（例如 `#5CB67B`）。

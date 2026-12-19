@@ -6,75 +6,75 @@
   --vp-font-family-mono: "JetBrains Mono", "SFMono-Regular", Consolas,
     "Liberation Mono", monospace;
 
-  --vp-c-brand-1: #5b4bc6;
-  --vp-c-brand-2: #6d5dfc;
-  --vp-c-brand-3: #4b3cb3;
-  --vp-c-brand-soft: rgba(91, 75, 198, 0.12);
-  --vp-c-brand-softer: rgba(91, 75, 198, 0.06);
+  --vp-c-brand-1: #2f8f5b;
+  --vp-c-brand-2: #5cb67b;
+  --vp-c-brand-3: #23764b;
+  --vp-c-brand-soft: rgba(47, 143, 91, 0.12);
+  --vp-c-brand-softer: rgba(47, 143, 91, 0.06);
 
-  --vp-c-bg: #fbfaff;
-  --vp-c-bg-alt: #f4f0ff;
-  --vp-c-bg-soft: #efebff;
+  --vp-c-bg: #f7fdf9;
+  --vp-c-bg-alt: #ecfaf1;
+  --vp-c-bg-soft: #e4f7ec;
   --vp-c-bg-elv: #ffffff;
-  --vp-c-gutter: #f4f0ff;
-  --vp-c-divider: rgba(91, 75, 198, 0.14);
-  --vp-c-border: rgba(91, 75, 198, 0.22);
-  --vp-c-text-1: #1d1933;
-  --vp-c-text-2: #4d4768;
-  --vp-c-text-3: #7a7394;
+  --vp-c-gutter: #ecfaf1;
+  --vp-c-divider: rgba(47, 143, 91, 0.14);
+  --vp-c-border: rgba(47, 143, 91, 0.22);
+  --vp-c-text-1: #13251b;
+  --vp-c-text-2: #405a4a;
+  --vp-c-text-3: #6d8577;
 
-  --vp-code-block-bg: #f3efff;
-  --vp-code-bg: rgba(91, 75, 198, 0.10);
+  --vp-code-block-bg: #f0fbf4;
+  --vp-code-bg: rgba(47, 143, 91, 0.10);
   --vp-code-color: var(--vp-c-brand-1);
-  --vp-code-line-highlight-color: rgba(91, 75, 198, 0.10);
+  --vp-code-line-highlight-color: rgba(47, 143, 91, 0.10);
 
-  --vp-nav-bg-color: rgba(251, 250, 255, 0.88);
-  --vp-sidebar-bg-color: #fbfaff;
+  --vp-nav-bg-color: rgba(247, 253, 249, 0.88);
+  --vp-sidebar-bg-color: #f7fdf9;
 
   --vp-button-brand-border: transparent;
   --vp-button-brand-text: #fff;
-  --vp-button-brand-bg: #5b4bc6;
+  --vp-button-brand-bg: #2f8f5b;
   --vp-button-brand-hover-border: transparent;
   --vp-button-brand-hover-text: #fff;
-  --vp-button-brand-hover-bg: #4b3cb3;
+  --vp-button-brand-hover-bg: #23764b;
   --vp-button-brand-active-border: transparent;
   --vp-button-brand-active-text: #fff;
-  --vp-button-brand-active-bg: #3f3299;
+  --vp-button-brand-active-bg: #1b5e3b;
 
-  --lp-card-shadow: rgba(58, 42, 130, 0.13);
-  --lp-scroll-thumb: rgba(91, 75, 198, 0.32);
-  --lp-scroll-thumb-hover: rgba(91, 75, 198, 0.56);
+  --lp-card-shadow: rgba(28, 88, 55, 0.13);
+  --lp-scroll-thumb: rgba(47, 143, 91, 0.32);
+  --lp-scroll-thumb-hover: rgba(47, 143, 91, 0.56);
 }
 
 .dark {
-  --vp-c-brand-1: #c1b3ff;
-  --vp-c-brand-2: #a999ff;
-  --vp-c-brand-3: #8f7cff;
-  --vp-c-brand-soft: rgba(153, 134, 255, 0.18);
-  --vp-c-brand-softer: rgba(153, 134, 255, 0.10);
+  --vp-c-brand-1: #9fe6b8;
+  --vp-c-brand-2: #7fd8a3;
+  --vp-c-brand-3: #5fc58c;
+  --vp-c-brand-soft: rgba(127, 216, 163, 0.18);
+  --vp-c-brand-softer: rgba(127, 216, 163, 0.10);
 
-  --vp-c-bg: #0f0c19;
-  --vp-c-bg-alt: #141020;
-  --vp-c-bg-soft: #1a1529;
-  --vp-c-bg-elv: #1f1932;
-  --vp-c-gutter: #0b0913;
-  --vp-c-divider: rgba(193, 179, 255, 0.15);
-  --vp-c-border: rgba(193, 179, 255, 0.22);
-  --vp-c-text-1: #f1eeff;
-  --vp-c-text-2: #c4bbe8;
-  --vp-c-text-3: #9289b6;
+  --vp-c-bg: #0b1410;
+  --vp-c-bg-alt: #101c16;
+  --vp-c-bg-soft: #14241b;
+  --vp-c-bg-elv: #192d21;
+  --vp-c-gutter: #080f0c;
+  --vp-c-divider: rgba(159, 230, 184, 0.15);
+  --vp-c-border: rgba(159, 230, 184, 0.22);
+  --vp-c-text-1: #eaf7ef;
+  --vp-c-text-2: #bfd4c5;
+  --vp-c-text-3: #8ca697;
 
-  --vp-code-block-bg: #151021;
-  --vp-code-bg: rgba(193, 179, 255, 0.12);
-  --vp-code-color: #d8ceff;
-  --vp-code-line-highlight-color: rgba(153, 134, 255, 0.18);
+  --vp-code-block-bg: #0e1a13;
+  --vp-code-bg: rgba(159, 230, 184, 0.12);
+  --vp-code-color: #d7f7e2;
+  --vp-code-line-highlight-color: rgba(127, 216, 163, 0.18);
 
-  --vp-nav-bg-color: rgba(15, 12, 25, 0.88);
-  --vp-sidebar-bg-color: #0f0c19;
+  --vp-nav-bg-color: rgba(11, 20, 16, 0.88);
+  --vp-sidebar-bg-color: #0b1410;
 
   --lp-card-shadow: rgba(0, 0, 0, 0.32);
-  --lp-scroll-thumb: rgba(193, 179, 255, 0.26);
-  --lp-scroll-thumb-hover: rgba(193, 179, 255, 0.48);
+  --lp-scroll-thumb: rgba(159, 230, 184, 0.26);
+  --lp-scroll-thumb-hover: rgba(159, 230, 184, 0.48);
 }
 
 html {
@@ -82,7 +82,7 @@ html {
 }
 
 ::selection {
-  background: rgba(138, 108, 255, 0.26);
+  background: rgba(92, 182, 123, 0.26);
 }
 
 * {
@@ -148,7 +148,7 @@ body {
 }
 
 .VPHero .image-src {
-  filter: drop-shadow(0 24px 60px rgba(91, 75, 198, 0.35));
+  filter: drop-shadow(0 24px 60px rgba(47, 143, 91, 0.35));
   transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.4s ease;
 }
 

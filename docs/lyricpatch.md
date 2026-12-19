@@ -8,6 +8,8 @@ LyricPatch 是给 **DerpFest v17** 状态栏歌词用的 LSPosed 模块：System
 
 ## 安装
 
+> 设置页右上角有搜索按钮，长按底栏「设置」也能打开设置搜索。
+
 1. 从 [Releases](https://github.com/guloi/xposed-lyricPatch/releases) 下载最新的 `LyricPatch-<版本>-<构建号>.apk`。
 2. 装好后打开 LSPosed，启用「歌词补丁」，作用域只勾 **SystemUI**。
 3. 重启 SystemUI（或重启手机）。状态栏出现歌词就说明生效了。
