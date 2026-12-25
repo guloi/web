@@ -14,7 +14,7 @@ export default defineConfig({
       { text: '使用说明', link: 'https://docs-lyricpatch.kusilk.de5.net/lyricpatch.html', target: '_self' },
       { text: '动画与高亮', link: 'https://docs-lyricpatch.kusilk.de5.net/animations.html', target: '_self' },
       { text: '文档', link: 'https://docs-lyricpatch.kusilk.de5.net/', target: '_self' },
-      { text: '下载', link: '' },
+      { text: '下载', link: 'https://github.com/guloi/xposed-lyricPatch/releases/latest' },
       { text: '更新日志', link: 'https://github.com/guloi/xposed-lyricPatch/releases' }
     ],
 

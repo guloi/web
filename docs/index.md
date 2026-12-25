@@ -14,7 +14,7 @@ hero:
       link: https://github.com/guloi/xposed-lyricPatch/releases/latest
     - theme: alt
       text: 使用说明
-      link: https://docs.kusilk.de5.net/lyricpatch.html
+      link: https://docs-lyricpatch.kusilk.de5.net/lyricpatch.html
       target: _self
     - theme: alt
       text: CI 构建
@@ -53,7 +53,7 @@ LyricPatch 是 LSPosed 模块，不碰音频、不改播放器，只在 SystemUI
 - 取到的歌词仍然交给 ROM 自己的 `LyricResponseParser` 渲染，所以状态栏的排版、点击、通知栏联动都还是系统原来那套；
 - 所有配置存在 App 里，SystemUI 通过 ContentProvider 只读拿配置，改完即生效。
 
-详细说明看 [使用说明](https://docs.kusilk.de5.net/lyricpatch.html)，键名和默认值看 [配置项参考](https://docs.kusilk.de5.net/config.html)。
+详细说明看 [使用说明](https://docs-lyricpatch.kusilk.de5.net/lyricpatch.html)，键名和默认值看 [配置项参考](https://docs-lyricpatch.kusilk.de5.net/config.html)。
 
 ## 兼容性
 
